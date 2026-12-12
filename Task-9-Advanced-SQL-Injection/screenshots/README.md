@@ -1,24 +1,18 @@
-# Task 9 screenshot inventory
-
-The 18 WebP images below are present in the local evidence package prepared for this task. They are **not yet committed as image blobs in this GitHub directory**; the connected GitHub file actions available in this session can create UTF-8 text files but cannot transfer local binary image files directly. The inventory is retained so the image transfer can be completed without losing track of the evidence.
-
-- 01-dvwa-sqli-page-and-request.webp
-- 02-burp-repeater-initial-response.webp
-- 03-burp-repeater-request-review.webp
-- 04-dvwa-medium-source-review.webp
-- 05-burp-medium-request-response.webp
-- 06-mariadb-database-table-enumeration.webp
-- 07-burp-repeater-order-by-request.webp
-- 07-users-table-schema.webp
-- 08-burp-repeater-response-review.webp
-- 08-users-table-records.webp
-- 09-burp-repeater-order-by-request.webp
-- 09-burp-repeater-request-payload.webp
-- 10-burp-repeater-response-review.webp
-- 10-order-by-1-http-200-response.webp
-- 11-burp-repeater-request-payload.webp
-- 11-order-by-1-response-body.webp
-- 12-order-by-1-http-200-response.webp
-- 13-order-by-1-response-body.webp
-
-All screenshots relate to the local DVWA lab. Review them for visible session identifiers or other secrets before publishing publicly.
+<img width="2048" height="1280" alt="13-order-by-1-response-body" src="https://github.com/user-attachments/assets/d237e21c-e907-44b1-ad82-df8b7a2af15d" />
+<img width="2048" height="1280" alt="12-order-by-1-http-200-response" src="https://github.com/user-attachments/assets/ee513015-ee8a-4814-87fb-391f81ac15dc" />
+<img width="2048" height="1280" alt="11-order-by-1-response-body" src="https://github.com/user-attachments/assets/f70b1eab-9985-4b22-acb4-597d65b97a64" />
+<img width="2048" height="1280" alt="11-burp-repeater-request-payload" src="https://github.com/user-attachments/assets/57f004cf-67f8-4123-8be2-9b068c66795c" />
+<img width="2048" height="1280" alt="10-order-by-1-http-200-response" src="https://github.com/user-attachments/assets/2ebc8b0f-608d-4b85-96b5-181c3012aa3a" />
+<img width="2048" height="1280" alt="10-burp-repeater-response-review" src="https://github.com/user-attachments/assets/0ef993e0-c6ac-4718-b40c-4b646fc036fd" />
+<img width="2048" height="1280" alt="09-burp-repeater-request-payload" src="https://github.com/user-attachments/assets/9298929e-01aa-4935-9f2a-42f6c490f6ce" />
+<img width="2048" height="1280" alt="09-burp-repeater-order-by-request" src="https://github.com/user-attachments/assets/c9124c14-575a-47c6-87df-a1a4ea35312d" />
+<img width="2048" height="1280" alt="08-users-table-records" src="https://github.com/user-attachments/assets/6f0c6961-81e7-41a9-899e-236bcce06d2d" />
+<img width="2048" height="1280" alt="08-burp-repeater-response-review" src="https://github.com/user-attachments/assets/af742aae-086b-4f37-946f-154c65d1accc" />
+<img width="2048" height="1280" alt="07-users-table-schema" src="https://github.com/user-attachments/assets/e80953ed-361a-46c8-a233-ec8b9dee8922" />
+<img width="2048" height="1280" alt="07-burp-repeater-order-by-request" src="https://github.com/user-attachments/assets/d5cca734-5672-4c1c-aa38-c035691cbfcc" />
+<img width="2048" height="1280" alt="06-mariadb-database-table-enumeration" src="https://github.com/user-attachments/assets/75d1774b-3ba4-4cfa-9dd6-1cc892a50694" />
+<img width="2048" height="1280" alt="05-burp-medium-request-response" src="https://github.com/user-attachments/assets/63e21042-c012-4824-a98c-89eaa342e12f" />
+<img width="2048" height="1280" alt="04-dvwa-medium-source-review" src="https://github.com/user-attachments/assets/b8dade02-6fcc-4b86-96ab-f6cdcb31ce43" />
+<img width="2048" height="1280" alt="03-burp-repeater-request-review" src="https://github.com/user-attachments/assets/a7fede3a-dbbe-4686-a9de-406dfbb58089" />
+<img width="2048" height="1280" alt="02-burp-repeater-initial-response" src="https://github.com/user-attachments/assets/03c6b4b1-30e9-4682-9486-157a1c810e3f" />
+<img width="2048" height="1280" alt="01-dvwa-sqli-page-and-request" src="https://github.com/user-attachments/assets/1d6579e7-c8a7-4feb-9dc9-8518b2863f9b" />
